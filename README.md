@@ -13,7 +13,7 @@ An LDR (light sensor) is read twice a second. When the room gets dark, an LED tu
 
 ## Wiring diagram
 
-[![Wiring diagram](wiring.png)](wiring.png)
+[![Wiring diagram](Wiring.png)](Wiring.png)
 
 | From | To |
 |------|----|
