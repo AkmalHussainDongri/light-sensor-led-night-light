@@ -28,7 +28,7 @@ An LDR (light sensor) is read twice a second. When the room gets dark, an LED tu
 
 ## Simulation
 
-![Simulation running](simulation.png)
+![Simulation running](Simulation.png)
 
 ## How to run
 
